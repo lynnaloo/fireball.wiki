@@ -1,5 +1,3 @@
-## Create a Sample Web Application
-
 Install Meteor.js
 ```
 curl https://install.meteor.com/ | sh
